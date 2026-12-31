@@ -63,11 +63,11 @@ For example:
 ```
 import joblib
 
-# Define or import NetworkFeatureEngineer first.
+# Import custom transformer BEFORE loading the model.
+from network_feature_engineer import NetworkFeatureEngineer
 
-model = joblib.load(
-    "models/logistic_regression.joblib"
-)
+# Load exported model
+model = joblib.load("models/logistic_regression.joblib")
 ```
 
 ## References
