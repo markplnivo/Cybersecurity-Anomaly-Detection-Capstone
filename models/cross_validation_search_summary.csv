@@ -1,0 +1,9 @@
+Model,Representation,Best CV Recall,Best Parameters,Search Time (seconds)
+Logistic Regression,Full preprocessed features,0.988562091503268,"{'classifier__class_weight': None, 'classifier__C': 0.1}",117.14003682136536
+Logistic Regression,SelectKBest (40 features),0.9904788838612367,"{'classifier__class_weight': None, 'classifier__C': 0.1}",48.060243129730225
+Decision Tree,Full preprocessed features,0.9609833249539133,"{'classifier__min_samples_split': 2, 'classifier__min_samples_leaf': 1, 'classifier__max_depth': 20, 'classifier__class_weight': None}",68.72334337234497
+Decision Tree,SelectKBest (40 features),0.958312384782973,"{'classifier__min_samples_split': 10, 'classifier__min_samples_leaf': 5, 'classifier__max_depth': None, 'classifier__class_weight': None}",50.88702607154846
+Random Forest,Full preprocessed features,0.9827593430534606,"{'classifier__n_estimators': 150, 'classifier__min_samples_leaf': 5, 'classifier__max_features': 'sqrt', 'classifier__max_depth': None, 'classifier__class_weight': None}",307.804137468338
+Random Forest,SelectKBest (40 features),0.9796170604994133,"{'classifier__n_estimators': 150, 'classifier__min_samples_leaf': 5, 'classifier__max_features': 'sqrt', 'classifier__max_depth': None, 'classifier__class_weight': None}",254.19733905792236
+XGBoost,Full preprocessed features,0.9437636165577342,"{'classifier__subsample': 0.8, 'classifier__reg_lambda': 1.0, 'classifier__n_estimators': 150, 'classifier__max_depth': 5, 'classifier__learning_rate': 0.1, 'classifier__colsample_bytree': 1.0}",18.898743867874146
+XGBoost,SelectKBest (40 features),0.9404432713256243,"{'classifier__subsample': 0.8, 'classifier__reg_lambda': 1.0, 'classifier__n_estimators': 150, 'classifier__max_depth': 5, 'classifier__learning_rate': 0.1, 'classifier__colsample_bytree': 1.0}",17.557779788970947

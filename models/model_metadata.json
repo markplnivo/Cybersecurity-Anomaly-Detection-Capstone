@@ -1,0 +1,27 @@
+{
+  "project": "Network Anomaly Detection using UNSW-NB15",
+  "target": "label (0=Normal, 1=Attack)",
+  "random_state": 42,
+  "validation_size": 0.2,
+  "cross_validation": {
+    "type": "StratifiedKFold",
+    "n_splits": 3,
+    "shuffle": true
+  },
+  "feature_representations": [
+    "Full preprocessed features",
+    "SelectKBest (40 features)"
+  ],
+  "truncated_svd_in_step4": false,
+  "preferred_supervised_model": "Logistic Regression",
+  "preferred_representation": "Full preprocessed features",
+  "preferred_threshold": 0.3208407951189224,
+  "exported_models": {
+    "Logistic Regression": "step4_outputs\\models\\logistic_regression.joblib",
+    "Decision Tree": "step4_outputs\\models\\decision_tree.joblib",
+    "Random Forest": "step4_outputs\\models\\random_forest.joblib",
+    "XGBoost": "step4_outputs\\models\\xgboost.joblib",
+    "Isolation Forest": "step4_outputs\\models\\isolation_forest.joblib"
+  },
+  "note": "Define/import NetworkFeatureEngineer before loading joblib artifacts in a fresh process."
+}
