@@ -49,3 +49,29 @@ The project aims to:
 6. Apply explainability techniques to investigate model predictions.
 7. Examine model limitations, operational subgroup performance, and ethical considerations.
 8. Develop a reproducible network anomaly detection workflow.
+
+## Loading exported models
+
+The trained models are saved using Joblib.
+
+The exported pipelines include the custom NetworkFeatureEngineer transformer.
+
+When loading an exported model in a fresh Python process, the NetworkFeatureEngineer class must first be defined or imported using a compatible implementation from the notebook.
+
+For example:
+
+```
+import joblib
+
+# Define or import NetworkFeatureEngineer first.
+
+model = joblib.load(
+    "models/logistic_regression.joblib"
+)
+```
+
+## References
+
+- UNSW Canberra, Australian Centre for Cyber Security. UNSW-NB15 Dataset. https://research.unsw.edu.au/projects/unsw-nb15-dataset
+
+- mrwellsdavid. UNSW-NB15 Dataset. Kaggle. https://www.kaggle.com/datasets/mrwellsdavid/unsw-nb15
